@@ -1,0 +1,49 @@
+# Build & Debug Outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Ll]og/
+[Ll]ogs/
+out/
+publish/
+artifacts/
+
+# App Settings & Secrets (never commit Neon DB credentials or JWT secret)
+appsettings.json
+appsettings.*.json
+!appsettings.example.json
+.env
+.env.*
+App_Data/
+*.pfx
+*.key
+
+# Visual Studio / IDE Files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.slnLaunch.user
+*.csproj.user
+*.Backup.tmp
+visual studio 2022/
+
+# NuGet & Temp Files
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+*.cache
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
